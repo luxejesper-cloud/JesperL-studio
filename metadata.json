@@ -1,0 +1,8 @@
+{
+  "name": " Askly Plus",
+  "description": "An AI companion app developed by JesperL. You can chat, make voice and video calls, and play games. It's designed to simulate a human-like interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
